@@ -1,0 +1,15 @@
+*.o
+*.out
+*.exe
+*.class
+*.pyc
+*.pyo
+*.pyd
+*.dll
+*.so
+*.dylib
+*.log
+*.tmp
+*.swp
+*.swo
+*.DS_Store
